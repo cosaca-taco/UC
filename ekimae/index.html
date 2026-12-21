@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>駅前まちづくりの方向性</title>
+<meta name="claude:search" content="地方の駅前商店街のまちづくり会社に向けた方向性メモ。大型再開発や観光依存ではなく、空き店舗を小さく使い直し、駅前を暮らしの拠点にする考え方を、AI時代の変化、先行事例、最初の一年の進め方、イベントで話し合う問いとともにまとめた一枚もの。夕暮れの商店街のイラスト入り。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4ef,#121a26);
+--ink:light-dark(#18202b,#eef0f3);
+--sub:light-dark(#4d5866,#aab4c1);
+--ai:light-dark(#1f3d63,#24456f);
+--ai2:light-dark(#e6ebf2,#1a2738);
+--acc:light-dark(#d9572b,#f07a4f);
+--line:light-dark(#d9d5cc,#2b3a4f);
+--card:light-dark(#ffffff,#182334)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.15;font-weight:900;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(24px,3.4vw,34px);line-height:1.3;font-weight:900;margin:0 0 .6em}
+h3{font-size:19px;line-height:1.45;margin:0 0 .35em}
+p{margin:0 0 1em;max-width:42em}
+.sub{color:var(--sub)}
+small,.note{font-size:13.5px;color:var(--sub)}
+a{color:inherit}
+
+/* hero */
+.hero{background:var(--ai);color:#fff;padding-bottom:0}
+.hero .lead{font-size:clamp(17px,2vw,19px);color:#dfe6ef;max-width:38em}
+.hero .tag{display:inline-block;font-size:14px;color:#ffd9c9;margin-bottom:12px}
+.pic{display:block;width:100%;height:auto;margin-top:24px}
+.pic text{font-family:"Zen Kaku Gothic New",sans-serif}
+
+nav.scroll{display:flex;gap:6px;white-space:nowrap;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+nav.scroll a{padding:8px 12px;border-radius:999px;text-decoration:none;font-size:14.5px;background:var(--ai2)}
+nav.scroll a:focus-visible{outline:2px solid var(--acc)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+
+/* conclusion */
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:8px}
+.three div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.three b{display:block;font-size:21px;line-height:1.4;margin-bottom:6px}
+.three b span{color:var(--acc)}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.cmp article{border-radius:14px;padding:22px;background:var(--card);border:1px solid var(--line)}
+.cmp article.pick{background:var(--ai);color:#fff;border-color:var(--ai)}
+.cmp article.pick .sub{color:#d6deea}
+.cmp ul{margin:.4em 0 0;padding-left:1.2em}
+.cmp .v{font-weight:700;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.cmp .pick .v{border-color:#ffffff40;color:#ffd9c9}
+
+/* AI rows */
+.rows{display:grid;gap:0;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row .was{color:var(--sub)}
+.row .now b{color:var(--acc)}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}}
+
+/* company model */
+.model{background:var(--ai2)}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin:18px 0 26px}
+.flow div{flex:1 1 150px;background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.flow div b{display:block;font-size:17px}
+.flow div.mid{background:var(--acc);color:#fff;border-color:var(--acc)}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.cases div{border-left:4px solid var(--ai);padding:4px 0 4px 14px}
+
+/* people */
+.ppl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.ppl div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ppl .who{font-weight:900;font-size:18px}
+.menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.menu span{background:var(--ai);color:#fff;border-radius:999px;padding:6px 14px;font-size:15px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;counter-reset:s}
+.steps div{padding:18px 20px 18px 0;border-top:6px solid var(--ai)}
+.steps div:nth-child(2){border-color:color-mix(in srgb,var(--ai) 70%,var(--acc))}
+.steps div:nth-child(3){border-color:color-mix(in srgb,var(--ai) 35%,var(--acc))}
+.steps div:nth-child(4){border-color:var(--acc)}
+.steps .t{font-size:14px;color:var(--sub)}
+.steps ul{margin:.3em 0 0;padding-left:1.2em}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:26px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi b{display:block;font-size:17px}
+
+/* questions */
+.q{background:var(--ai);color:#fff}
+.q ol{margin:0;padding-left:1.4em;display:grid;gap:12px;max-width:52em}
+.q li{font-size:18px;line-height:1.6}
+.q li span{display:block;font-size:15px;color:#d6deea}
+.q .note{color:#c5d0de}
+.foot{font-size:14px;color:var(--sub)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="in">
+    <span class="tag">まちづくり新会社 設立イベントに向けたメモ</span>
+    <h1>駅前は「大きく建てる」より、「小さく使い直して、住む人を増やす」</h1>
+    <p class="lead">人口が減り地価が上がらない時代、借金で大きな建物を建てる再開発は回収の見込みが立ちにくい。観光客は入口にはなるが、まちを支えるのは住む人と働く人です。AIで「小さな商売」と「場所を選ばない仕事」の負担が下がった今こそ、空き店舗を一軒ずつ使い直し、駅前を<strong>徒歩5分で暮らしが完結する場所</strong>にする。新会社はその「家守（やもり）」になれます。</p>
+  </div>
+  <svg class="pic" viewBox="0 0 1200 420" role="img" aria-label="夕暮れの駅前商店街。空き店舗がコワーキング、診療所とカフェ、陶芸工房、子どもの居場所、住まいに生まれ変わり、駅に電車が着いている様子">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3d63"/><stop offset="1" stop-color="#e98a62"/></linearGradient>
+      <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3b0"/><stop offset="1" stop-color="#ffb877"/></linearGradient>
+    </defs>
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <path d="M0 250 C120 190 220 170 330 200 C430 150 540 120 640 170 C760 110 880 140 980 180 C1060 160 1140 170 1200 190 L1200 300 L0 300Z" fill="#7d6f86" opacity=".55"/>
+    <path d="M0 275 C150 235 260 230 380 250 C520 210 660 215 780 240 C900 220 1050 225 1200 245 L1200 310 L0 310Z" fill="#54506e" opacity=".75"/>
+    <!-- station -->
+    <g>
+      <rect x="20" y="215" width="210" height="110" fill="#e9e2d4"/>
+      <rect x="20" y="215" width="210" height="110" fill="#000" opacity=".08" transform="translate(150 0) scale(.2857 1)"/>
+      <path d="M8 218 L125 170 L242 218Z" fill="#3a2f2a"/>
+      <rect x="70" y="232" width="110" height="20" rx="3" fill="#1f3d63"/>
+      <text x="125" y="247" fill="#fff" font-size="14" text-anchor="middle" font-weight="700">駅</text>
+      <rect x="50" y="262" width="40" height="63" fill="url(#win)"/><rect x="105" y="262" width="40" height="63" fill="url(#win)"/><rect x="160" y="262" width="40" height="63" fill="url(#win)"/>
+    </g>
+    <!-- train -->
+    <g>
+      <rect x="0" y="330" width="1200" height="8" fill="#2a2a33"/>
+      <rect x="-20" y="296" width="260" height="34" rx="8" fill="#f2f2ee"/>
+      <rect x="-20" y="318" width="260" height="6" fill="#d9572b"/>
+      <g fill="#2c4a70"><rect x="10" y="302" width="30" height="12" rx="2"/><rect x="55" y="302" width="30" height="12" rx="2"/><rect x="100" y="302" width="30" height="12" rx="2"/><rect x="145" y="302" width="30" height="12" rx="2"/><rect x="190" y="302" width="30" height="12" rx="2"/></g>
+    </g>
+    <!-- shops -->
+    <g id="shops"></g>
+    <rect x="0" y="338" width="1200" height="82" fill="#3b3a44"/>
+    <rect x="0" y="338" width="1200" height="5" fill="#5a5965"/>
+    <g fill="#f6f4ef" opacity=".5"><rect x="80" y="378" width="60" height="5"/><rect x="260" y="378" width="60" height="5"/><rect x="440" y="378" width="60" height="5"/><rect x="620" y="378" width="60" height="5"/><rect x="800" y="378" width="60" height="5"/><rect x="980" y="378" width="60" height="5"/></g>
+    <!-- people -->
+    <g fill="#1b1b22">
+      <circle cx="350" cy="352" r="6"/><rect x="345" y="358" width="10" height="22" rx="4"/>
+      <circle cx="368" cy="358" r="4.5"/><rect x="364" y="363" width="8" height="16" rx="3"/>
+      <circle cx="610" cy="350" r="6"/><rect x="605" y="356" width="10" height="24" rx="4"/>
+      <circle cx="905" cy="352" r="6"/><rect x="900" y="358" width="10" height="22" rx="4"/><rect x="913" y="364" width="14" height="12" rx="2"/>
+    </g>
+  </svg>
+</header>
+
+<nav class="scroll" aria-label="目次">
+  <a href="#ketsuron">結論</a><a href="#hikaku">3つの道</a><a href="#ai">AIで何が変わる</a><a href="#kaisha">新会社の型</a><a href="#kurashi">誰に住んでもらう</a><a href="#ichinen">最初の1年</a><a href="#toi">今夜の問い</a>
+</nav>
+
+<section class="band" id="ketsuron">
+  <div class="in">
+    <h2>方向性は三つの言葉にまとまります</h2>
+    <div class="three">
+      <div><b><span>持たない</span>・借りて使う</b>大きな箱を建てず、空き店舗・空き家を借りてリノベし、テナントを先に決めてから又貸しする。借金と空室のリスクを小さく保つ。</div>
+      <div><b><span>小さく</span>・たくさん</b>一つの大型施設ではなく、家賃数万円の小さな店・仕事場を何十軒も。AIで経理・予約・発信・翻訳の手間が減り、一人でも始めやすい。</div>
+      <div><b><span>住む</span>人を増やす</b>来訪者数より、駅前に住む人・平日昼にいる人を数える。職・住・医・食・学が徒歩圏にそろう「質の高い暮らし」を商品にする。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="hikaku" style="padding-top:0">
+  <div class="in">
+    <h2>再開発・観光・暮らし ― 三つの道の違い</h2>
+    <div class="cmp">
+      <article>
+        <h3>大型再開発</h3>
+        <p class="sub">駅前に複合ビルを建て、上層を売って建設費を賄う方式が多い。</p>
+        <ul><li>売れる床・入るテナントの需要が前提</li><li>人口減少下では需要を読み違えると空き床と借金が残る</li><li>完成まで10年近く、途中で方針を変えにくい</li></ul>
+        <p class="v">駅前に住む人を増やす効果はあり得るが、失敗の規模が大きい</p>
+      </article>
+      <article>
+        <h3>観光（インバウンド）</h3>
+        <p class="sub">中山道の宿場町などに外国人旅行者が増えている。</p>
+        <ul><li>外貨と賑わいをすぐ生む</li><li>為替・国際情勢で客足が大きく変わる</li><li>平日の暮らしの需要（医療・買い物・保育）は増えない</li></ul>
+        <p class="v">否定せず「入口」に。泊まる・何度も来る・住む、へつなげる</p>
+      </article>
+      <article class="pick">
+        <h3>暮らしの拠点化（提案）</h3>
+        <p class="sub">空き店舗を一軒ずつ使い直し、住む・働く・小さく商う人を増やす。</p>
+        <ul><li>一件あたりの投資が小さく、失敗しても直せる</li><li>家賃と事業収益で会社が回る</li><li>名古屋圏への通勤・リモート勤務の人に選ばれる理由をつくる</li></ul>
+        <p class="v">時間はかかるが、人口減少期でも積み上がる</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ai" style="padding-top:0">
+  <div class="in">
+    <h2>AIの時代に、駅前にとって変わること</h2>
+    <p class="sub">AIそのものが人を呼ぶわけではありません。「人が駅前で小さく始める・暮らす」ためのコストを下げる道具として効きます。</p>
+    <div class="rows" id="airows"></div>
+  </div>
+</section>
+
+<section class="band model" id="kaisha">
+  <div class="in">
+    <h2>新会社は「家守（やもり）会社」として、借りて・直して・貸す</h2>
+    <p>江戸の家守のように、持ち主に代わって物件を預かり、入居者を育てて家賃で回す。行政は道路・広場・規制緩和を担い、会社は民間の稼ぐ部分を担う、という役割分担です。</p>
+    <div class="flow">
+      <div><b>空き店舗の持ち主</b>使い道がない物件を、長期で会社に貸す</div>
+      <div class="mid"><b>まちづくり会社</b>最低限の改修、入居者の募集と伴走、家賃の差額と運営益で収入</div>
+      <div><b>小さな事業者・住む人</b>初期費用を抑えて出店・入居。AIで経営の手間も軽く</div>
+      <div><b>行政・金融機関</b>道路や広場の使い方、規制の柔軟化、地元金融の小口融資</div>
+    </div>
+    <h3>参考になる先行例</h3>
+    <div class="cases">
+      <div><b>北九州・小倉魚町</b><br>2011年ごろから「リノベーションスクール」で空きビルを一棟ずつ再生。補助金頼みにせず、家守会社が事業として回す型の原点。</div>
+      <div><b>岩手・紫波町「オガール」</b><br>テナントを先に決め、借りられる家賃から建物の規模を逆算した公民連携。建ててから人を探す再開発の逆を行った例。</div>
+      <div><b>長野・善光寺門前</b><br>空き家・空き店舗を一軒ずつ紹介・改修し、小さな店や事務所、住まいが少しずつ集まった例。</div>
+    </div>
+    <p class="note" style="margin-top:14px">事例の年や内容は概要です。イベントで紹介する前に各地の公式情報でご確認ください。</p>
+  </div>
+</section>
+
+<section class="band" id="kurashi">
+  <div class="in">
+    <h2>来てほしい・住んでほしいのは、この四つの層</h2>
+    <div class="ppl">
+      <div><span class="who">名古屋圏に通う・リモートで働く子育て世代</span><p>中央線で名古屋へ出られ、家賃と広さに余裕がある。駅前に保育・小児科・コワーキングがあれば選ぶ理由になる。</p></div>
+      <div><span class="who">Uターン・地元出身の若手</span><p>親の近くで、小さく店や仕事を始めたい人。家賃数万円・改修済みの「一軒目」が背中を押す。</p></div>
+      <div><span class="who">車を手放したい元気なシニア</span><p>郊外の戸建てから、病院・買い物・交流が徒歩圏の駅前へ。住み替えは空き家の循環も生む。</p></div>
+      <div><span class="who">観光から関係人口へ</span><p>宿場町や陶磁器の産地を訪ねた人が、泊まり、通い、ワーケーションし、やがて住む。外国人客もこの入口に含める。</p></div>
+    </div>
+    <div class="menu" aria-label="駅前で徒歩5分にそろえたいもの">
+      <span>働く場所</span><span>診療所・薬局</span><span>保育・学童</span><span>毎日の食料品</span><span>朝と夜に開く飲食</span><span>工房・ものづくり</span><span>お試し居住の部屋</span><span>集まれる広場</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ichinen" style="padding-top:0">
+  <div class="in">
+    <h2>最初の1年は、小さく始めて数字で確かめる</h2>
+    <div class="steps">
+      <div><span class="t">1〜3か月</span><h3>棚卸しと仲間集め</h3><ul><li>空き店舗・空き家を一軒ずつ調べ、持ち主の意向とともに地図にする</li><li>使いたい人を公募し、名簿にする</li></ul></div>
+      <div><span class="t">4〜6か月</span><h3>一軒目をつくる</h3><ul><li>コワーキング＋カフェなど、平日昼に人がいる用途から</li><li>入居者を先に決めてから改修する</li></ul></div>
+      <div><span class="t">7〜9か月</span><h3>通りを使う</h3><ul><li>月一回のマーケットや夜の屋台で、出店希望者を試す場をつくる</li><li>お試し居住を一部屋から</li></ul></div>
+      <div><span class="t">10〜12か月</span><h3>二軒目・三軒目へ</h3><ul><li>一軒目の収支を公開し、持ち主の不安を減らす</li><li>地元金融機関と小口融資の枠組みを相談</li></ul></div>
+    </div>
+    <div class="kpi" aria-label="追いかける指標">
+      <div><b>新規開業の数</b>駅前で年に何軒、店や事務所が始まったか</div>
+      <div><b>駅前に住む人の数</b>徒歩圏の転入・居住者の増減</div>
+      <div><b>平日昼の人通り</b>イベントの日ではなく、普通の日の数</div>
+      <div><b>会社の収支</b>補助金を除いて、家賃と事業で黒字か</div>
+    </div>
+  </div>
+</section>
+
+<section class="band q" id="toi">
+  <div class="in">
+    <h2>今夜、会場で聞いてみたい問い</h2>
+    <ol>
+      <li>会社は何で稼ぎますか？<span>補助金が終わった後も残る収入源（家賃・運営・事業）があるか。</span></li>
+      <li>最初の一軒はどこで、誰が入りますか？<span>計画より、具体的な物件と入居者の顔が見えているか。</span></li>
+      <li>何を数えて、成功とみなしますか？<span>来場者数ではなく、開業数・居住者数・平日の人通りか。</span></li>
+      <li>行政・商店街・持ち主との役割分担は？<span>道路や広場の使い方、空き店舗を貸してもらう説得を誰が担うか。</span></li>
+      <li>次の担い手は誰ですか？<span>20〜40代が経営や現場に入っているか。外から来た人を受け入れる仕組みがあるか。</span></li>
+    </ol>
+    <p class="note" style="margin-top:22px">この資料は一般的な考え方の整理です。多治見・瑞浪の再開発の具体的な事業内容や、地域の数字は確認していません。会場での議論のたたき台としてお使いください。</p>
+  </div>
+</section>
+
+<script>
+{
+  const shops=[
+    {x:250,w:150,h:120,c:"#c9b79c",roof:"#5b4636",t:"コワーキング",s:"元・洋品店"},
+    {x:410,w:140,h:100,c:"#d8cdb9",roof:"#3e4b5c",t:"診療所とカフェ",s:"元・銀行支店"},
+    {x:560,w:130,h:130,c:"#b99a7d",roof:"#4a3a2f",t:"陶の工房",s:"元・呉服店"},
+    {x:700,w:150,h:110,c:"#d2c4ad",roof:"#57423a",t:"子どもの居場所",s:"元・書店"},
+    {x:860,w:160,h:150,c:"#c4b39a",roof:"#3e4b5c",t:"上は住まい",s:"下は食堂"},
+    {x:1030,w:170,h:115,c:"#bfae96",roof:"#4a3a2f",t:"お試し居住",s:"元・空き家"}
+  ];
+  const g=document.getElementById('shops');
+  g.innerHTML=shops.map(s=>{
+    const y=338-s.h;
+    return `<g>
+      <rect x="${s.x}" y="${y}" width="${s.w}" height="${s.h}" fill="${s.c}"/>
+      <rect x="${s.x+s.w*0.78}" y="${y}" width="${s.w*0.22}" height="${s.h}" fill="#000" opacity=".12"/>
+      <rect x="${s.x-6}" y="${y-10}" width="${s.w+12}" height="12" fill="${s.roof}"/>
+      <rect x="${s.x+10}" y="${y+14}" width="${s.w-20}" height="${Math.max(24,s.h*0.28)}" fill="url(#win)" opacity=".9"/>
+      <rect x="${s.x+14}" y="${338-50}" width="${s.w-28}" height="50" fill="url(#win)"/>
+      <rect x="${s.x+8}" y="${338-62}" width="${s.w-16}" height="10" fill="#d9572b"/>
+      <rect x="${s.x+8}" y="${y-48}" width="${s.w-16}" height="34" rx="6" fill="#ffffff" opacity=".94"/>
+      <text x="${s.x+s.w/2}" y="${y-33}" font-size="13" font-weight="700" text-anchor="middle" fill="#1f3d63" textLength="${Math.min(s.w-28,s.t.length*13)}" lengthAdjust="spacingAndGlyphs">${s.t}</text>
+      <text x="${s.x+s.w/2}" y="${y-19}" font-size="11.5" text-anchor="middle" fill="#6a6f78">${s.s}</text>
+    </g>`;
+  }).join('');
+
+  const ai=[
+    ["小さな店の経営は、経理・予約・発信に人手がかかった","<b>AIが事務と発信を肩代わり</b>。一人店主・夫婦経営でも回る規模が広がる"],
+    ["外国人客には言葉の壁があった","<b>翻訳・多言語案内がほぼ無料</b>。観光客を常連・関係人口へつなげやすい"],
+    ["仕事は都市の会社にあり、通勤が前提だった","<b>場所を選ばない仕事が増えた</b>。駅前は「通勤しない人の職場」になれる"],
+    ["空き店舗の情報は持ち主の頭の中にあった","<b>物件・持ち主・借りたい人を台帳と地図に</b>。マッチングを小さな会社でも回せる"],
+    ["高齢者の見守りや移動は人手頼みだった","<b>見守り・予約制の乗り合いなど、少人数で支える仕組み</b>を試しやすい"]
+  ];
+  document.getElementById('airows').innerHTML=ai.map(([a,b])=>`<div class="row"><div class="was">これまで：${a}</div><div class="now">これから：${b}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
